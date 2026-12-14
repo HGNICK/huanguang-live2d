@@ -107,9 +107,9 @@
    "src": "./characters/huanguang/parts/sock_L.png",
    "bounds": {
     "x": 991,
-    "y": 662,
+    "y": 652,
     "w": 109,
-    "h": 256
+    "h": 266
    },
    "visible": true,
    "opacity": 1
@@ -129,9 +129,9 @@
    "src": "./characters/huanguang/parts/sock_R.png",
    "bounds": {
     "x": 858,
-    "y": 669,
+    "y": 659,
     "w": 70,
-    "h": 249
+    "h": 259
    },
    "visible": true,
    "opacity": 1
@@ -621,9 +621,9 @@
    "opacity": 1
   },
   {
-   "id": "eyeball_L",
-   "name": "eyeball_L",
-   "nameZh": "左眼",
+   "id": "eye_L_sclera",
+   "name": "eye_L_sclera",
+   "nameZh": "眼白_L",
    "group": "face",
    "zIndex": 440,
    "pivot": [
@@ -632,7 +632,7 @@
    ],
    "meshCols": 8,
    "meshRows": 4,
-   "src": "./characters/huanguang/parts/eyeball_L.png",
+   "src": "./characters/huanguang/parts/eye_L_sclera.png",
    "bounds": {
     "x": 917,
     "y": 127,
@@ -643,9 +643,31 @@
    "opacity": 1
   },
   {
-   "id": "eyeball_R",
-   "name": "eyeball_R",
-   "nameZh": "右眼",
+   "id": "eye_L_iris",
+   "name": "eye_L_iris",
+   "nameZh": "虹膜_L",
+   "group": "face",
+   "zIndex": 445,
+   "pivot": [
+    930,
+    133
+   ],
+   "meshCols": 8,
+   "meshRows": 4,
+   "src": "./characters/huanguang/parts/eye_L_iris.png",
+   "bounds": {
+    "x": 917,
+    "y": 127,
+    "w": 25,
+    "h": 14
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_R_sclera",
+   "name": "eye_R_sclera",
+   "nameZh": "眼白_R",
    "group": "face",
    "zIndex": 450,
    "pivot": [
@@ -654,7 +676,29 @@
    ],
    "meshCols": 8,
    "meshRows": 4,
-   "src": "./characters/huanguang/parts/eyeball_R.png",
+   "src": "./characters/huanguang/parts/eye_R_sclera.png",
+   "bounds": {
+    "x": 966,
+    "y": 118,
+    "w": 28,
+    "h": 13
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_R_iris",
+   "name": "eye_R_iris",
+   "nameZh": "虹膜_R",
+   "group": "face",
+   "zIndex": 455,
+   "pivot": [
+    980,
+    125
+   ],
+   "meshCols": 8,
+   "meshRows": 4,
+   "src": "./characters/huanguang/parts/eye_R_iris.png",
    "bounds": {
     "x": 966,
     "y": 118,
@@ -682,6 +726,50 @@
     "y": 152,
     "w": 18,
     "h": 16
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_L_closed",
+   "name": "eye_L_closed",
+   "nameZh": "闭眼_L",
+   "group": "face",
+   "zIndex": 460,
+   "pivot": [
+    930,
+    133
+   ],
+   "meshCols": 8,
+   "meshRows": 4,
+   "src": "./characters/huanguang/parts/eye_L_closed.png",
+   "bounds": {
+    "x": 917,
+    "y": 125,
+    "w": 28,
+    "h": 25
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_R_closed",
+   "name": "eye_R_closed",
+   "nameZh": "闭眼_R",
+   "group": "face",
+   "zIndex": 470,
+   "pivot": [
+    980,
+    125
+   ],
+   "meshCols": 8,
+   "meshRows": 4,
+   "src": "./characters/huanguang/parts/eye_R_closed.png",
+   "bounds": {
+    "x": 966,
+    "y": 116,
+    "w": 28,
+    "h": 22
    },
    "visible": true,
    "opacity": 1
