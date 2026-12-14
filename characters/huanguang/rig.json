@@ -63,6 +63,50 @@
    "opacity": 1
   },
   {
+   "id": "back_hair_upper",
+   "name": "back_hair_upper",
+   "nameZh": "back_hair_upper",
+   "group": "hair",
+   "zIndex": 2,
+   "pivot": [
+    1914,
+    113
+   ],
+   "meshCols": 10,
+   "meshRows": 4,
+   "src": "./characters/huanguang/parts/back_hair_upper.png",
+   "bounds": {
+    "x": 1722,
+    "y": 56,
+    "w": 384,
+    "h": 114
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "back_hair_mid",
+   "name": "back_hair_mid",
+   "nameZh": "back_hair_mid",
+   "group": "hair",
+   "zIndex": 3,
+   "pivot": [
+    1919,
+    284
+   ],
+   "meshCols": 10,
+   "meshRows": 4,
+   "src": "./characters/huanguang/parts/back_hair_mid.png",
+   "bounds": {
+    "x": 1733,
+    "y": 170,
+    "w": 373,
+    "h": 228
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
    "id": "leg_L_thigh",
    "name": "leg_L_thigh",
    "nameZh": "左大腿",
@@ -1405,28 +1449,6 @@
    "opacity": 1
   },
   {
-   "id": "back_hair_upper",
-   "name": "back_hair_upper",
-   "nameZh": "back_hair_upper",
-   "group": "hair",
-   "zIndex": 460,
-   "pivot": [
-    1914,
-    113
-   ],
-   "meshCols": 10,
-   "meshRows": 4,
-   "src": "./characters/huanguang/parts/back_hair_upper.png",
-   "bounds": {
-    "x": 1722,
-    "y": 56,
-    "w": 384,
-    "h": 114
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
    "id": "mouth_lip_open",
    "name": "mouth_lip_open",
    "nameZh": "张嘴",
@@ -1444,28 +1466,6 @@
     "y": 304,
     "w": 36,
     "h": 32
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "back_hair_mid",
-   "name": "back_hair_mid",
-   "nameZh": "back_hair_mid",
-   "group": "hair",
-   "zIndex": 461,
-   "pivot": [
-    1919,
-    284
-   ],
-   "meshCols": 10,
-   "meshRows": 4,
-   "src": "./characters/huanguang/parts/back_hair_mid.png",
-   "bounds": {
-    "x": 1727,
-    "y": 54,
-    "w": 381,
-    "h": 346
    },
    "visible": true,
    "opacity": 1
