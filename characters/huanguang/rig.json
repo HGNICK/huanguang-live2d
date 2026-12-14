@@ -626,8 +626,8 @@
    "meshRows": 6,
    "src": "./characters/huanguang/parts/armwarmer_lower_R.png",
    "bounds": {
-    "x": 1530,
-    "y": 859,
+    "x": 1526,
+    "y": 849,
     "w": 230,
     "h": 203
    },
@@ -1022,12 +1022,12 @@
    "meshRows": 2,
    "src": "./characters/huanguang/parts/eye_L_highlight_sub.png",
    "bounds": {
-    "x": 1844,
-    "y": 258,
-    "w": 24,
-    "h": 24
+    "x": 1834,
+    "y": 254,
+    "w": 50,
+    "h": 28
    },
-   "visible": false,
+   "visible": true,
    "opacity": 1
   },
   {
@@ -1089,11 +1089,11 @@
    "src": "./characters/huanguang/parts/eye_L_lashes_lower.png",
    "bounds": {
     "x": 1834,
-    "y": 272,
+    "y": 254,
     "w": 50,
     "h": 28
    },
-   "visible": false,
+   "visible": true,
    "opacity": 1
   },
   {
@@ -1110,12 +1110,12 @@
    "meshRows": 2,
    "src": "./characters/huanguang/parts/eye_L_crease.png",
    "bounds": {
-    "x": 1828,
-    "y": 234,
-    "w": 66,
-    "h": 32
+    "x": 1834,
+    "y": 254,
+    "w": 50,
+    "h": 28
    },
-   "visible": false,
+   "visible": true,
    "opacity": 1
   },
   {
@@ -1220,12 +1220,12 @@
    "meshRows": 2,
    "src": "./characters/huanguang/parts/eye_R_highlight_sub.png",
    "bounds": {
-    "x": 1942,
-    "y": 240,
-    "w": 24,
-    "h": 24
+    "x": 1932,
+    "y": 236,
+    "w": 56,
+    "h": 26
    },
-   "visible": false,
+   "visible": true,
    "opacity": 1
   },
   {
@@ -1287,11 +1287,11 @@
    "src": "./characters/huanguang/parts/eye_R_lashes_lower.png",
    "bounds": {
     "x": 1932,
-    "y": 252,
+    "y": 236,
     "w": 56,
     "h": 26
    },
-   "visible": false,
+   "visible": true,
    "opacity": 1
   },
   {
@@ -1308,12 +1308,12 @@
    "meshRows": 2,
    "src": "./characters/huanguang/parts/eye_R_crease.png",
    "bounds": {
-    "x": 1926,
-    "y": 218,
-    "w": 68,
-    "h": 32
+    "x": 1932,
+    "y": 236,
+    "w": 56,
+    "h": 26
    },
-   "visible": false,
+   "visible": true,
    "opacity": 1
   },
   {
