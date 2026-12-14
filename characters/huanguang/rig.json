@@ -201,17 +201,17 @@
    "group": "body",
    "zIndex": 120,
    "pivot": [
-    869,
-    1149
+    1905,
+    885
    ],
    "meshCols": 8,
    "meshRows": 4,
    "src": "./characters/huanguang/parts/shorts_waist.png",
    "bounds": {
-    "x": 690,
-    "y": 1118,
-    "w": 358,
-    "h": 62
+    "x": 1700,
+    "y": 856,
+    "w": 410,
+    "h": 58
    },
    "visible": true,
    "opacity": 1
@@ -223,17 +223,17 @@
    "group": "body",
    "zIndex": 121,
    "pivot": [
-    953,
-    1303
+    1995,
+    978
    ],
    "meshCols": 10,
    "meshRows": 6,
    "src": "./characters/huanguang/parts/shorts_leg_L.png",
    "bounds": {
-    "x": 858,
-    "y": 1170,
-    "w": 190,
-    "h": 266
+    "x": 1878,
+    "y": 898,
+    "w": 234,
+    "h": 160
    },
    "visible": true,
    "opacity": 1
@@ -245,17 +245,17 @@
    "group": "body",
    "zIndex": 122,
    "pivot": [
-    783,
-    1303
+    1791,
+    978
    ],
    "meshCols": 10,
    "meshRows": 6,
    "src": "./characters/huanguang/parts/shorts_leg_R.png",
    "bounds": {
-    "x": 690,
-    "y": 1170,
+    "x": 1698,
+    "y": 898,
     "w": 186,
-    "h": 266
+    "h": 160
    },
    "visible": true,
    "opacity": 1
@@ -267,17 +267,17 @@
    "group": "body",
    "zIndex": 123,
    "pivot": [
-    873,
-    1208
+    1900,
+    931
    ],
    "meshCols": 8,
    "meshRows": 4,
    "src": "./characters/huanguang/parts/shorts_drawstring.png",
    "bounds": {
-    "x": 840,
-    "y": 1148,
-    "w": 66,
-    "h": 120
+    "x": 1852,
+    "y": 860,
+    "w": 96,
+    "h": 142
    },
    "visible": true,
    "opacity": 1
@@ -289,17 +289,17 @@
    "group": "body",
    "zIndex": 124,
    "pivot": [
-    873,
-    1195
+    1901,
+    904
    ],
    "meshCols": 8,
    "meshRows": 4,
    "src": "./characters/huanguang/parts/shorts_bow.png",
    "bounds": {
-    "x": 828,
-    "y": 1150,
-    "w": 90,
-    "h": 90
+    "x": 1840,
+    "y": 856,
+    "w": 122,
+    "h": 96
    },
    "visible": true,
    "opacity": 1
