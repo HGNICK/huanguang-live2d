@@ -1,0 +1,12 @@
+{
+ "id": "huanguang",
+ "name": {
+  "zh-CN": "幻光",
+  "en": "Huanguang"
+ },
+ "author": "huanguang-ip",
+ "license": "CC-BY-NC-SA-4.0",
+ "tagline": {
+  "zh-CN": "本地流水线拆件（Nano Banana 3 + 主体对照）"
+ }
+}
