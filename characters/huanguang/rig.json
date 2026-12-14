@@ -63,50 +63,6 @@
    "opacity": 1
   },
   {
-   "id": "shoe_L",
-   "name": "shoe_L",
-   "nameZh": "左鞋",
-   "group": "body",
-   "zIndex": 10,
-   "pivot": [
-    2180,
-    1980
-   ],
-   "meshCols": 8,
-   "meshRows": 8,
-   "src": "./characters/huanguang/parts/shoe_L.png",
-   "bounds": {
-    "x": 2106,
-    "y": 1872,
-    "w": 152,
-    "h": 246
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "shoe_R",
-   "name": "shoe_R",
-   "nameZh": "右鞋",
-   "group": "body",
-   "zIndex": 20,
-   "pivot": [
-    1810,
-    1980
-   ],
-   "meshCols": 8,
-   "meshRows": 8,
-   "src": "./characters/huanguang/parts/shoe_R.png",
-   "bounds": {
-    "x": 1740,
-    "y": 1888,
-    "w": 144,
-    "h": 234
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
    "id": "sock_L",
    "name": "sock_L",
    "nameZh": "左袜",
@@ -278,6 +234,116 @@
     "y": 190,
     "w": 156,
     "h": 164
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "shorts_waist",
+   "name": "shorts_waist",
+   "nameZh": "shorts_waist",
+   "group": "body",
+   "zIndex": 120,
+   "pivot": [
+    869,
+    1149
+   ],
+   "meshCols": 8,
+   "meshRows": 4,
+   "src": "./characters/huanguang/parts/shorts_waist.png",
+   "bounds": {
+    "x": 690,
+    "y": 1118,
+    "w": 358,
+    "h": 62
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "shorts_leg_L",
+   "name": "shorts_leg_L",
+   "nameZh": "shorts_leg_L",
+   "group": "body",
+   "zIndex": 121,
+   "pivot": [
+    953,
+    1303
+   ],
+   "meshCols": 10,
+   "meshRows": 6,
+   "src": "./characters/huanguang/parts/shorts_leg_L.png",
+   "bounds": {
+    "x": 858,
+    "y": 1170,
+    "w": 190,
+    "h": 266
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "shorts_leg_R",
+   "name": "shorts_leg_R",
+   "nameZh": "shorts_leg_R",
+   "group": "body",
+   "zIndex": 122,
+   "pivot": [
+    783,
+    1303
+   ],
+   "meshCols": 10,
+   "meshRows": 6,
+   "src": "./characters/huanguang/parts/shorts_leg_R.png",
+   "bounds": {
+    "x": 690,
+    "y": 1170,
+    "w": 186,
+    "h": 266
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "shorts_drawstring",
+   "name": "shorts_drawstring",
+   "nameZh": "shorts_drawstring",
+   "group": "body",
+   "zIndex": 123,
+   "pivot": [
+    873,
+    1208
+   ],
+   "meshCols": 8,
+   "meshRows": 4,
+   "src": "./characters/huanguang/parts/shorts_drawstring.png",
+   "bounds": {
+    "x": 840,
+    "y": 1148,
+    "w": 66,
+    "h": 120
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "shorts_bow",
+   "name": "shorts_bow",
+   "nameZh": "shorts_bow",
+   "group": "body",
+   "zIndex": 124,
+   "pivot": [
+    873,
+    1195
+   ],
+   "meshCols": 8,
+   "meshRows": 4,
+   "src": "./characters/huanguang/parts/shorts_bow.png",
+   "bounds": {
+    "x": 828,
+    "y": 1150,
+    "w": 90,
+    "h": 90
    },
    "visible": true,
    "opacity": 1
@@ -520,6 +586,94 @@
     "y": 932,
     "w": 136,
     "h": 230
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "shoe_upper_L",
+   "name": "shoe_upper_L",
+   "nameZh": "鞋面_L",
+   "group": "body",
+   "zIndex": 252,
+   "pivot": [
+    2182,
+    1995
+   ],
+   "meshCols": 8,
+   "meshRows": 6,
+   "src": "./characters/huanguang/parts/shoe_upper_L.png",
+   "bounds": {
+    "x": 2106,
+    "y": 1872,
+    "w": 152,
+    "h": 246
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "shoe_upper_R",
+   "name": "shoe_upper_R",
+   "nameZh": "鞋面_R",
+   "group": "body",
+   "zIndex": 253,
+   "pivot": [
+    1812,
+    2005
+   ],
+   "meshCols": 8,
+   "meshRows": 6,
+   "src": "./characters/huanguang/parts/shoe_upper_R.png",
+   "bounds": {
+    "x": 1740,
+    "y": 1888,
+    "w": 144,
+    "h": 234
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "shoe_sole_L",
+   "name": "shoe_sole_L",
+   "nameZh": "鞋底_L",
+   "group": "body",
+   "zIndex": 254,
+   "pivot": [
+    2182,
+    2083
+   ],
+   "meshCols": 8,
+   "meshRows": 3,
+   "src": "./characters/huanguang/parts/shoe_sole_L.png",
+   "bounds": {
+    "x": 2106,
+    "y": 2049,
+    "w": 152,
+    "h": 69
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "shoe_sole_R",
+   "name": "shoe_sole_R",
+   "nameZh": "鞋底_R",
+   "group": "body",
+   "zIndex": 255,
+   "pivot": [
+    1812,
+    2089
+   ],
+   "meshCols": 8,
+   "meshRows": 3,
+   "src": "./characters/huanguang/parts/shoe_sole_R.png",
+   "bounds": {
+    "x": 1740,
+    "y": 2056,
+    "w": 144,
+    "h": 66
    },
    "visible": true,
    "opacity": 1
