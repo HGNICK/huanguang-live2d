@@ -576,16 +576,16 @@
    "zIndex": 211,
    "pivot": [
     2208,
-    957
+    952
    ],
    "meshCols": 6,
    "meshRows": 6,
    "src": "./characters/huanguang/parts/armwarmer_lower_L.png",
    "bounds": {
-    "x": 2100,
-    "y": 865,
-    "w": 216,
-    "h": 185
+    "x": 2093,
+    "y": 851,
+    "w": 230,
+    "h": 203
    },
    "visible": true,
    "opacity": 1
