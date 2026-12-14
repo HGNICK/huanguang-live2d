@@ -687,50 +687,6 @@
    "opacity": 1
   },
   {
-   "id": "eye_L_closed",
-   "name": "eye_L_closed",
-   "nameZh": "左眼闭眼",
-   "group": "face",
-   "zIndex": 470,
-   "pivot": [
-    930,
-    133
-   ],
-   "meshCols": 8,
-   "meshRows": 4,
-   "src": "./characters/huanguang/parts/eye_L_closed.png",
-   "bounds": {
-    "x": 918,
-    "y": 122,
-    "w": 28,
-    "h": 25
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "eye_R_closed",
-   "name": "eye_R_closed",
-   "nameZh": "右眼闭眼",
-   "group": "face",
-   "zIndex": 475,
-   "pivot": [
-    980,
-    125
-   ],
-   "meshCols": 8,
-   "meshRows": 4,
-   "src": "./characters/huanguang/parts/eye_R_closed.png",
-   "bounds": {
-    "x": 965,
-    "y": 115,
-    "w": 28,
-    "h": 22
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
    "id": "headdress_main",
    "name": "headdress_main",
    "nameZh": "耳机",
