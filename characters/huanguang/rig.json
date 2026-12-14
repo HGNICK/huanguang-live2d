@@ -99,9 +99,13 @@
    "src": "./characters/huanguang/parts/back_hair_mid.png",
    "bounds": {
     "x": 1733,
-    "y": 170,
+    "y": 56,
     "w": 373,
-    "h": 228
+    "h": 342,
+    "pivot": [
+     1919,
+     227
+    ]
    },
    "visible": true,
    "opacity": 1
@@ -1638,9 +1642,9 @@
    "meshRows": 6,
    "src": "./characters/huanguang/parts/headdress_cup_R.png",
    "bounds": {
-    "x": 1745,
+    "x": 1742,
     "y": 150,
-    "w": 165,
+    "w": 170,
     "h": 270
    },
    "visible": true,
@@ -1660,9 +1664,9 @@
    "meshRows": 6,
    "src": "./characters/huanguang/parts/headdress_cup_L.png",
    "bounds": {
-    "x": 1992,
+    "x": 1990,
     "y": 150,
-    "w": 165,
+    "w": 170,
     "h": 270
    },
    "visible": true,
