@@ -52,7 +52,7 @@
    ],
    "meshCols": 16,
    "meshRows": 36,
-   "src": "./characters/huanguang/parts/body_base.png?v=20261214a",
+   "src": "./characters/huanguang/parts/body_base.png",
    "bounds": {
     "x": 0,
     "y": 0,
@@ -74,7 +74,7 @@
    ],
    "meshCols": 10,
    "meshRows": 4,
-   "src": "./characters/huanguang/parts/back_hair_upper.png?v=20261214a",
+   "src": "./characters/huanguang/parts/back_hair_upper.png",
    "bounds": {
     "x": 1722,
     "y": 56,
@@ -96,7 +96,7 @@
    ],
    "meshCols": 10,
    "meshRows": 4,
-   "src": "./characters/huanguang/parts/back_hair_mid.png?v=20261214a",
+   "src": "./characters/huanguang/parts/back_hair_mid.png",
    "bounds": {
     "x": 1733,
     "y": 56,
@@ -122,7 +122,7 @@
    ],
    "meshCols": 8,
    "meshRows": 12,
-   "src": "./characters/huanguang/parts/leg_L_thigh.png?v=20261214a",
+   "src": "./characters/huanguang/parts/leg_L_thigh.png",
    "bounds": {
     "x": 1962,
     "y": 1272,
@@ -144,7 +144,7 @@
    ],
    "meshCols": 8,
    "meshRows": 12,
-   "src": "./characters/huanguang/parts/leg_R_thigh.png?v=20261214a",
+   "src": "./characters/huanguang/parts/leg_R_thigh.png",
    "bounds": {
     "x": 1744,
     "y": 1272,
@@ -166,7 +166,7 @@
    ],
    "meshCols": 6,
    "meshRows": 6,
-   "src": "./characters/huanguang/parts/body_neck.png?v=20261214a",
+   "src": "./characters/huanguang/parts/body_neck.png",
    "bounds": {
     "x": 1862,
     "y": 498,
@@ -188,7 +188,7 @@
    ],
    "meshCols": 6,
    "meshRows": 6,
-   "src": "./characters/huanguang/parts/body_neck_ext.png?v=20261214a",
+   "src": "./characters/huanguang/parts/body_neck_ext.png",
    "bounds": {
     "x": 1862,
     "y": 420,
@@ -210,7 +210,7 @@
    ],
    "meshCols": 10,
    "meshRows": 6,
-   "src": "./characters/huanguang/parts/neck_shadow.png?v=20261214a",
+   "src": "./characters/huanguang/parts/neck_shadow.png",
    "bounds": {
     "x": 1826,
     "y": 340,
@@ -232,7 +232,7 @@
    ],
    "meshCols": 14,
    "meshRows": 14,
-   "src": "./characters/huanguang/parts/face_base.png?v=20261214a",
+   "src": "./characters/huanguang/parts/face_base.png",
    "bounds": {
     "x": 1832,
     "y": 190,
@@ -254,7 +254,7 @@
    ],
    "meshCols": 8,
    "meshRows": 4,
-   "src": "./characters/huanguang/parts/skirt_waist.png?v=20261214a",
+   "src": "./characters/huanguang/parts/skirt_waist.png",
    "bounds": {
     "x": 1700,
     "y": 856,
@@ -276,7 +276,7 @@
    ],
    "meshCols": 10,
    "meshRows": 6,
-   "src": "./characters/huanguang/parts/skirt_leg_L.png?v=20261214a",
+   "src": "./characters/huanguang/parts/skirt_leg_L.png",
    "bounds": {
     "x": 1878,
     "y": 898,
@@ -298,7 +298,7 @@
    ],
    "meshCols": 10,
    "meshRows": 6,
-   "src": "./characters/huanguang/parts/skirt_leg_R.png?v=20261214a",
+   "src": "./characters/huanguang/parts/skirt_leg_R.png",
    "bounds": {
     "x": 1698,
     "y": 898,
@@ -320,7 +320,7 @@
    ],
    "meshCols": 8,
    "meshRows": 4,
-   "src": "./characters/huanguang/parts/skirt_drawstring.png?v=20261214a",
+   "src": "./characters/huanguang/parts/skirt_drawstring.png",
    "bounds": {
     "x": 1852,
     "y": 860,
@@ -342,7 +342,7 @@
    ],
    "meshCols": 8,
    "meshRows": 4,
-   "src": "./characters/huanguang/parts/skirt_bow.png?v=20261214a",
+   "src": "./characters/huanguang/parts/skirt_bow.png",
    "bounds": {
     "x": 1840,
     "y": 856,
@@ -364,7 +364,7 @@
    ],
    "meshCols": 4,
    "meshRows": 3,
-   "src": "./characters/huanguang/parts/nose.png?v=20261214a",
+   "src": "./characters/huanguang/parts/nose.png",
    "bounds": {
     "x": 1888,
     "y": 260,
@@ -386,7 +386,7 @@
    ],
    "meshCols": 8,
    "meshRows": 8,
-   "src": "./characters/huanguang/parts/body_belly.png?v=20261214a",
+   "src": "./characters/huanguang/parts/body_belly.png",
    "bounds": {
     "x": 1756,
     "y": 720,
@@ -408,7 +408,7 @@
    ],
    "meshCols": 14,
    "meshRows": 10,
-   "src": "./characters/huanguang/parts/bodice_tee_chest.png?v=20261214a",
+   "src": "./characters/huanguang/parts/bodice_tee_chest.png",
    "bounds": {
     "x": 1764,
     "y": 450,
@@ -430,7 +430,7 @@
    ],
    "meshCols": 14,
    "meshRows": 4,
-   "src": "./characters/huanguang/parts/bodice_tee_hem.png?v=20261214a",
+   "src": "./characters/huanguang/parts/bodice_tee_hem.png",
    "bounds": {
     "x": 1764,
     "y": 616,
@@ -452,7 +452,7 @@
    ],
    "meshCols": 10,
    "meshRows": 4,
-   "src": "./characters/huanguang/parts/jacket_torso_hood.png?v=20261214a",
+   "src": "./characters/huanguang/parts/jacket_torso_hood.png",
    "bounds": {
     "x": 1638,
     "y": 454,
@@ -474,7 +474,7 @@
    ],
    "meshCols": 10,
    "meshRows": 12,
-   "src": "./characters/huanguang/parts/jacket_torso_R.png?v=20261214a",
+   "src": "./characters/huanguang/parts/jacket_torso_R.png",
    "bounds": {
     "x": 2095,
     "y": 450,
@@ -496,7 +496,7 @@
    ],
    "meshCols": 10,
    "meshRows": 12,
-   "src": "./characters/huanguang/parts/jacket_torso_L.png?v=20261214a",
+   "src": "./characters/huanguang/parts/jacket_torso_L.png",
    "bounds": {
     "x": 1628,
     "y": 450,
@@ -518,7 +518,7 @@
    ],
    "meshCols": 8,
    "meshRows": 12,
-   "src": "./characters/huanguang/parts/jacket_torso_sleeve_L.png?v=20261214a",
+   "src": "./characters/huanguang/parts/jacket_torso_sleeve_L.png",
    "bounds": {
     "x": 1753,
     "y": 450,
@@ -540,7 +540,7 @@
    ],
    "meshCols": 8,
    "meshRows": 12,
-   "src": "./characters/huanguang/parts/jacket_torso_sleeve_R.png?v=20261214a",
+   "src": "./characters/huanguang/parts/jacket_torso_sleeve_R.png",
    "bounds": {
     "x": 2006,
     "y": 450,
@@ -562,7 +562,7 @@
    ],
    "meshCols": 10,
    "meshRows": 10,
-   "src": "./characters/huanguang/parts/arm_L_skin.png?v=20261214a",
+   "src": "./characters/huanguang/parts/arm_L_skin.png",
    "bounds": {
     "x": 2122,
     "y": 760,
@@ -584,7 +584,7 @@
    ],
    "meshCols": 10,
    "meshRows": 10,
-   "src": "./characters/huanguang/parts/arm_R_skin.png?v=20261214a",
+   "src": "./characters/huanguang/parts/arm_R_skin.png",
    "bounds": {
     "x": 1546,
     "y": 760,
@@ -606,7 +606,7 @@
    ],
    "meshCols": 6,
    "meshRows": 6,
-   "src": "./characters/huanguang/parts/arm_L_armwarmer_upper.png?v=20261214a",
+   "src": "./characters/huanguang/parts/arm_L_armwarmer_upper.png",
    "bounds": {
     "x": 2100,
     "y": 688,
@@ -628,7 +628,7 @@
    ],
    "meshCols": 6,
    "meshRows": 6,
-   "src": "./characters/huanguang/parts/arm_L_armwarmer_lower.png?v=20261214a",
+   "src": "./characters/huanguang/parts/arm_L_armwarmer_lower.png",
    "bounds": {
     "x": 2093,
     "y": 851,
@@ -650,7 +650,7 @@
    ],
    "meshCols": 6,
    "meshRows": 6,
-   "src": "./characters/huanguang/parts/arm_R_armwarmer_upper.png?v=20261214a",
+   "src": "./characters/huanguang/parts/arm_R_armwarmer_upper.png",
    "bounds": {
     "x": 1530,
     "y": 684,
@@ -672,7 +672,7 @@
    ],
    "meshCols": 6,
    "meshRows": 6,
-   "src": "./characters/huanguang/parts/arm_R_armwarmer_lower.png?v=20261214a",
+   "src": "./characters/huanguang/parts/arm_R_armwarmer_lower.png",
    "bounds": {
     "x": 1526,
     "y": 849,
@@ -694,7 +694,7 @@
    ],
    "meshCols": 6,
    "meshRows": 6,
-   "src": "./characters/huanguang/parts/hand_L.png?v=20261214a",
+   "src": "./characters/huanguang/parts/hand_L.png",
    "bounds": {
     "x": 2222,
     "y": 932,
@@ -716,7 +716,7 @@
    ],
    "meshCols": 8,
    "meshRows": 3,
-   "src": "./characters/huanguang/parts/leg_L_sock_top.png?v=20261214a",
+   "src": "./characters/huanguang/parts/leg_L_sock_top.png",
    "bounds": {
     "x": 1982,
     "y": 1304,
@@ -738,7 +738,7 @@
    ],
    "meshCols": 8,
    "meshRows": 12,
-   "src": "./characters/huanguang/parts/leg_L_sock_leg.png?v=20261214a",
+   "src": "./characters/huanguang/parts/leg_L_sock_leg.png",
    "bounds": {
     "x": 1982,
     "y": 1378,
@@ -760,7 +760,7 @@
    ],
    "meshCols": 8,
    "meshRows": 3,
-   "src": "./characters/huanguang/parts/leg_R_sock_top.png?v=20261214a",
+   "src": "./characters/huanguang/parts/leg_R_sock_top.png",
    "bounds": {
     "x": 1716,
     "y": 1318,
@@ -782,7 +782,7 @@
    ],
    "meshCols": 8,
    "meshRows": 4,
-   "src": "./characters/huanguang/parts/leg_L_sock_foot.png?v=20261214a",
+   "src": "./characters/huanguang/parts/leg_L_sock_foot.png",
    "bounds": {
     "x": 1982,
     "y": 1740,
@@ -804,7 +804,7 @@
    ],
    "meshCols": 8,
    "meshRows": 12,
-   "src": "./characters/huanguang/parts/leg_R_sock_leg.png?v=20261214a",
+   "src": "./characters/huanguang/parts/leg_R_sock_leg.png",
    "bounds": {
     "x": 1716,
     "y": 1390,
@@ -826,7 +826,7 @@
    ],
    "meshCols": 8,
    "meshRows": 4,
-   "src": "./characters/huanguang/parts/leg_R_sock_foot.png?v=20261214a",
+   "src": "./characters/huanguang/parts/leg_R_sock_foot.png",
    "bounds": {
     "x": 1716,
     "y": 1742,
@@ -848,7 +848,7 @@
    ],
    "meshCols": 6,
    "meshRows": 6,
-   "src": "./characters/huanguang/parts/hand_R.png?v=20261214a",
+   "src": "./characters/huanguang/parts/hand_R.png",
    "bounds": {
     "x": 1474,
     "y": 932,
@@ -870,7 +870,7 @@
    ],
    "meshCols": 8,
    "meshRows": 6,
-   "src": "./characters/huanguang/parts/shoe_upper_L.png?v=20261214a",
+   "src": "./characters/huanguang/parts/shoe_upper_L.png",
    "bounds": {
     "x": 2106,
     "y": 1872,
@@ -892,7 +892,7 @@
    ],
    "meshCols": 8,
    "meshRows": 6,
-   "src": "./characters/huanguang/parts/shoe_upper_R.png?v=20261214a",
+   "src": "./characters/huanguang/parts/shoe_upper_R.png",
    "bounds": {
     "x": 1740,
     "y": 1888,
@@ -914,7 +914,7 @@
    ],
    "meshCols": 8,
    "meshRows": 3,
-   "src": "./characters/huanguang/parts/shoe_sole_L.png?v=20261214a",
+   "src": "./characters/huanguang/parts/shoe_sole_L.png",
    "bounds": {
     "x": 2106,
     "y": 2049,
@@ -936,7 +936,7 @@
    ],
    "meshCols": 8,
    "meshRows": 3,
-   "src": "./characters/huanguang/parts/shoe_sole_R.png?v=20261214a",
+   "src": "./characters/huanguang/parts/shoe_sole_R.png",
    "bounds": {
     "x": 1740,
     "y": 2056,
@@ -958,7 +958,7 @@
    ],
    "meshCols": 6,
    "meshRows": 2,
-   "src": "./characters/huanguang/parts/brow_L.png?v=20261214a",
+   "src": "./characters/huanguang/parts/brow_L.png",
    "bounds": {
     "x": 1829,
     "y": 228,
@@ -980,7 +980,7 @@
    ],
    "meshCols": 6,
    "meshRows": 2,
-   "src": "./characters/huanguang/parts/brow_R.png?v=20261214a",
+   "src": "./characters/huanguang/parts/brow_R.png",
    "bounds": {
     "x": 1930,
     "y": 210,
@@ -1002,7 +1002,7 @@
    ],
    "meshCols": 8,
    "meshRows": 4,
-   "src": "./characters/huanguang/parts/eye_L_sclera.png?v=20261214a",
+   "src": "./characters/huanguang/parts/eye_L_sclera.png",
    "bounds": {
     "x": 1838,
     "y": 258,
@@ -1024,7 +1024,7 @@
    ],
    "meshCols": 8,
    "meshRows": 4,
-   "src": "./characters/huanguang/parts/eye_L_iris.png?v=20261214a",
+   "src": "./characters/huanguang/parts/eye_L_iris.png",
    "bounds": {
     "x": 1834,
     "y": 254,
@@ -1046,7 +1046,7 @@
    ],
    "meshCols": 4,
    "meshRows": 3,
-   "src": "./characters/huanguang/parts/eye_L_highlight_main.png?v=20261214a",
+   "src": "./characters/huanguang/parts/eye_L_highlight_main.png",
    "bounds": {
     "x": 1834,
     "y": 254,
@@ -1068,7 +1068,7 @@
    ],
    "meshCols": 3,
    "meshRows": 2,
-   "src": "./characters/huanguang/parts/eye_L_highlight_sub.png?v=20261214a",
+   "src": "./characters/huanguang/parts/eye_L_highlight_sub.png",
    "bounds": {
     "x": 1834,
     "y": 254,
@@ -1090,7 +1090,7 @@
    ],
    "meshCols": 4,
    "meshRows": 3,
-   "src": "./characters/huanguang/parts/eye_L_starry.png?v=20261214a",
+   "src": "./characters/huanguang/parts/eye_L_starry.png",
    "bounds": {
     "x": 1834,
     "y": 254,
@@ -1112,7 +1112,7 @@
    ],
    "meshCols": 8,
    "meshRows": 2,
-   "src": "./characters/huanguang/parts/eye_L_lashes_upper.png?v=20261214a",
+   "src": "./characters/huanguang/parts/eye_L_lashes_upper.png",
    "bounds": {
     "x": 1834,
     "y": 254,
@@ -1134,7 +1134,7 @@
    ],
    "meshCols": 8,
    "meshRows": 2,
-   "src": "./characters/huanguang/parts/eye_L_lashes_lower.png?v=20261214a",
+   "src": "./characters/huanguang/parts/eye_L_lashes_lower.png",
    "bounds": {
     "x": 1834,
     "y": 254,
@@ -1156,7 +1156,7 @@
    ],
    "meshCols": 6,
    "meshRows": 2,
-   "src": "./characters/huanguang/parts/eye_L_crease.png?v=20261214a",
+   "src": "./characters/huanguang/parts/eye_L_crease.png",
    "bounds": {
     "x": 1834,
     "y": 254,
@@ -1178,7 +1178,7 @@
    ],
    "meshCols": 8,
    "meshRows": 4,
-   "src": "./characters/huanguang/parts/eye_L_closed.png?v=20261214a",
+   "src": "./characters/huanguang/parts/eye_L_closed.png",
    "bounds": {
     "x": 1830,
     "y": 254,
@@ -1200,7 +1200,7 @@
    ],
    "meshCols": 8,
    "meshRows": 4,
-   "src": "./characters/huanguang/parts/eye_R_sclera.png?v=20261214a",
+   "src": "./characters/huanguang/parts/eye_R_sclera.png",
    "bounds": {
     "x": 1935,
     "y": 240,
@@ -1222,7 +1222,7 @@
    ],
    "meshCols": 8,
    "meshRows": 4,
-   "src": "./characters/huanguang/parts/eye_R_iris.png?v=20261214a",
+   "src": "./characters/huanguang/parts/eye_R_iris.png",
    "bounds": {
     "x": 1932,
     "y": 236,
@@ -1244,7 +1244,7 @@
    ],
    "meshCols": 4,
    "meshRows": 3,
-   "src": "./characters/huanguang/parts/eye_R_highlight_main.png?v=20261214a",
+   "src": "./characters/huanguang/parts/eye_R_highlight_main.png",
    "bounds": {
     "x": 1932,
     "y": 236,
@@ -1266,7 +1266,7 @@
    ],
    "meshCols": 3,
    "meshRows": 2,
-   "src": "./characters/huanguang/parts/eye_R_highlight_sub.png?v=20261214a",
+   "src": "./characters/huanguang/parts/eye_R_highlight_sub.png",
    "bounds": {
     "x": 1932,
     "y": 236,
@@ -1288,7 +1288,7 @@
    ],
    "meshCols": 4,
    "meshRows": 3,
-   "src": "./characters/huanguang/parts/eye_R_starry.png?v=20261214a",
+   "src": "./characters/huanguang/parts/eye_R_starry.png",
    "bounds": {
     "x": 1932,
     "y": 236,
@@ -1310,7 +1310,7 @@
    ],
    "meshCols": 8,
    "meshRows": 2,
-   "src": "./characters/huanguang/parts/eye_R_lashes_upper.png?v=20261214a",
+   "src": "./characters/huanguang/parts/eye_R_lashes_upper.png",
    "bounds": {
     "x": 1932,
     "y": 236,
@@ -1332,7 +1332,7 @@
    ],
    "meshCols": 8,
    "meshRows": 2,
-   "src": "./characters/huanguang/parts/eye_R_lashes_lower.png?v=20261214a",
+   "src": "./characters/huanguang/parts/eye_R_lashes_lower.png",
    "bounds": {
     "x": 1932,
     "y": 236,
@@ -1354,7 +1354,7 @@
    ],
    "meshCols": 6,
    "meshRows": 2,
-   "src": "./characters/huanguang/parts/eye_R_crease.png?v=20261214a",
+   "src": "./characters/huanguang/parts/eye_R_crease.png",
    "bounds": {
     "x": 1932,
     "y": 236,
@@ -1376,7 +1376,7 @@
    ],
    "meshCols": 8,
    "meshRows": 4,
-   "src": "./characters/huanguang/parts/eye_R_closed.png?v=20261214a",
+   "src": "./characters/huanguang/parts/eye_R_closed.png",
    "bounds": {
     "x": 1936,
     "y": 229,
@@ -1398,7 +1398,7 @@
    ],
    "meshCols": 4,
    "meshRows": 3,
-   "src": "./characters/huanguang/parts/mouth_cavity.png?v=20261214a",
+   "src": "./characters/huanguang/parts/mouth_cavity.png",
    "bounds": {
     "x": 1902,
     "y": 304,
@@ -1420,7 +1420,7 @@
    ],
    "meshCols": 6,
    "meshRows": 3,
-   "src": "./characters/huanguang/parts/mouth_tongue.png?v=20261214a",
+   "src": "./characters/huanguang/parts/mouth_tongue.png",
    "bounds": {
     "x": 1902,
     "y": 304,
@@ -1442,7 +1442,7 @@
    ],
    "meshCols": 6,
    "meshRows": 2,
-   "src": "./characters/huanguang/parts/mouth_teeth.png?v=20261214a",
+   "src": "./characters/huanguang/parts/mouth_teeth.png",
    "bounds": {
     "x": 1902,
     "y": 304,
@@ -1464,7 +1464,7 @@
    ],
    "meshCols": 4,
    "meshRows": 3,
-   "src": "./characters/huanguang/parts/mouth_lip_open.png?v=20261214a",
+   "src": "./characters/huanguang/parts/mouth_lip_open.png",
    "bounds": {
     "x": 1902,
     "y": 304,
@@ -1486,7 +1486,7 @@
    ],
    "meshCols": 4,
    "meshRows": 3,
-   "src": "./characters/huanguang/parts/mouth_pout.png?v=20261214a",
+   "src": "./characters/huanguang/parts/mouth_pout.png",
    "bounds": {
     "x": 1907,
     "y": 304,
@@ -1508,7 +1508,7 @@
    ],
    "meshCols": 8,
    "meshRows": 4,
-   "src": "./characters/huanguang/parts/mouth_closed.png?v=20261214a",
+   "src": "./characters/huanguang/parts/mouth_closed.png",
    "bounds": {
     "x": 1902,
     "y": 304,
@@ -1530,7 +1530,7 @@
    ],
    "meshCols": 10,
    "meshRows": 14,
-   "src": "./characters/huanguang/parts/hair_side_L_a.png?v=20261214a",
+   "src": "./characters/huanguang/parts/hair_side_L_a.png",
    "bounds": {
     "x": 1726,
     "y": 90,
@@ -1552,7 +1552,7 @@
    ],
    "meshCols": 10,
    "meshRows": 14,
-   "src": "./characters/huanguang/parts/hair_side_L_b.png?v=20261214a",
+   "src": "./characters/huanguang/parts/hair_side_L_b.png",
    "bounds": {
     "x": 1733,
     "y": 192,
@@ -1574,7 +1574,7 @@
    ],
    "meshCols": 10,
    "meshRows": 14,
-   "src": "./characters/huanguang/parts/hair_side_R_a.png?v=20261214a",
+   "src": "./characters/huanguang/parts/hair_side_R_a.png",
    "bounds": {
     "x": 1954,
     "y": 60,
@@ -1596,7 +1596,7 @@
    ],
    "meshCols": 10,
    "meshRows": 14,
-   "src": "./characters/huanguang/parts/hair_side_R_b.png?v=20261214a",
+   "src": "./characters/huanguang/parts/hair_side_R_b.png",
    "bounds": {
     "x": 1954,
     "y": 174,
@@ -1618,7 +1618,7 @@
    ],
    "meshCols": 10,
    "meshRows": 6,
-   "src": "./characters/huanguang/parts/headdress_band.png?v=20261214a",
+   "src": "./characters/huanguang/parts/headdress_band.png",
    "bounds": {
     "x": 1760,
     "y": 30,
@@ -1640,7 +1640,7 @@
    ],
    "meshCols": 8,
    "meshRows": 6,
-   "src": "./characters/huanguang/parts/headdress_cup_R.png?v=20261214a",
+   "src": "./characters/huanguang/parts/headdress_cup_R.png",
    "bounds": {
     "x": 1742,
     "y": 150,
@@ -1662,7 +1662,7 @@
    ],
    "meshCols": 8,
    "meshRows": 6,
-   "src": "./characters/huanguang/parts/headdress_cup_L.png?v=20261214a",
+   "src": "./characters/huanguang/parts/headdress_cup_L.png",
    "bounds": {
     "x": 1990,
     "y": 150,
@@ -1684,7 +1684,7 @@
    ],
    "meshCols": 8,
    "meshRows": 10,
-   "src": "./characters/huanguang/parts/hair_bangs_center.png?v=20261214a",
+   "src": "./characters/huanguang/parts/hair_bangs_center.png",
    "bounds": {
     "x": 1862,
     "y": 76,
@@ -1706,7 +1706,7 @@
    ],
    "meshCols": 8,
    "meshRows": 10,
-   "src": "./characters/huanguang/parts/hair_bangs_side_L.png?v=20261214a",
+   "src": "./characters/huanguang/parts/hair_bangs_side_L.png",
    "bounds": {
     "x": 1794,
     "y": 76,
@@ -1728,7 +1728,7 @@
    ],
    "meshCols": 8,
    "meshRows": 10,
-   "src": "./characters/huanguang/parts/hair_bangs_side_R.png?v=20261214a",
+   "src": "./characters/huanguang/parts/hair_bangs_side_R.png",
    "bounds": {
     "x": 1939,
     "y": 76,
