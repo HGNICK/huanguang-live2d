@@ -1462,10 +1462,10 @@
    "meshRows": 4,
    "src": "./characters/huanguang/parts/back_hair_mid.png",
    "bounds": {
-    "x": 1733,
-    "y": 170,
-    "w": 373,
-    "h": 228
+    "x": 1727,
+    "y": 54,
+    "w": 381,
+    "h": 346
    },
    "visible": true,
    "opacity": 1
