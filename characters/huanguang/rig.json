@@ -393,23 +393,89 @@
    "opacity": 1
   },
   {
-   "id": "bodice_tee",
-   "name": "bodice_tee",
-   "nameZh": "白色短上衣",
+   "id": "tee_chest",
+   "name": "tee_chest",
+   "nameZh": "上衣胸片",
    "group": "body",
    "zIndex": 160,
    "pivot": [
-    1910,
-    600
+    1911,
+    536
    ],
-   "meshCols": 16,
-   "meshRows": 14,
-   "src": "./characters/huanguang/parts/bodice_tee.png",
+   "meshCols": 14,
+   "meshRows": 10,
+   "src": "./characters/huanguang/parts/tee_chest.png",
    "bounds": {
     "x": 1764,
     "y": 450,
     "w": 294,
-    "h": 240
+    "h": 172
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "tee_hem",
+   "name": "tee_hem",
+   "nameZh": "上衣下摆",
+   "group": "body",
+   "zIndex": 161,
+   "pivot": [
+    1911,
+    653
+   ],
+   "meshCols": 14,
+   "meshRows": 4,
+   "src": "./characters/huanguang/parts/tee_hem.png",
+   "bounds": {
+    "x": 1764,
+    "y": 616,
+    "w": 294,
+    "h": 74
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "hoodie_hood",
+   "name": "hoodie_hood",
+   "nameZh": "帽兜",
+   "group": "body",
+   "zIndex": 170,
+   "pivot": [
+    1926,
+    510
+   ],
+   "meshCols": 10,
+   "meshRows": 4,
+   "src": "./characters/huanguang/parts/hoodie_hood.png",
+   "bounds": {
+    "x": 1638,
+    "y": 454,
+    "w": 576,
+    "h": 113
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "hoodie_R",
+   "name": "hoodie_R",
+   "nameZh": "外套衣身_R",
+   "group": "body",
+   "zIndex": 180,
+   "pivot": [
+    2115,
+    729
+   ],
+   "meshCols": 12,
+   "meshRows": 12,
+   "src": "./characters/huanguang/parts/hoodie_R.png",
+   "bounds": {
+    "x": 2006,
+    "y": 450,
+    "w": 218,
+    "h": 558
    },
    "visible": true,
    "opacity": 1
@@ -417,14 +483,14 @@
   {
    "id": "hoodie_L",
    "name": "hoodie_L",
-   "nameZh": "外套左片",
+   "nameZh": "外套衣身_L",
    "group": "body",
-   "zIndex": 180,
+   "zIndex": 185,
    "pivot": [
-    1800,
-    760
+    1736,
+    716
    ],
-   "meshCols": 14,
+   "meshCols": 12,
    "meshRows": 12,
    "src": "./characters/huanguang/parts/hoodie_L.png",
    "bounds": {
@@ -437,22 +503,44 @@
    "opacity": 1
   },
   {
-   "id": "hoodie_R",
-   "name": "hoodie_R",
-   "nameZh": "外套右片",
+   "id": "hoodie_sleeve_L",
+   "name": "hoodie_sleeve_L",
+   "nameZh": "外套袖_L",
    "group": "body",
-   "zIndex": 190,
+   "zIndex": 186,
    "pivot": [
-    2020,
-    760
+    1798,
+    716
    ],
-   "meshCols": 14,
+   "meshCols": 8,
    "meshRows": 12,
-   "src": "./characters/huanguang/parts/hoodie_R.png",
+   "src": "./characters/huanguang/parts/hoodie_sleeve_L.png",
+   "bounds": {
+    "x": 1753,
+    "y": 450,
+    "w": 91,
+    "h": 532
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "hoodie_sleeve_R",
+   "name": "hoodie_sleeve_R",
+   "nameZh": "外套袖_R",
+   "group": "body",
+   "zIndex": 187,
+   "pivot": [
+    2051,
+    729
+   ],
+   "meshCols": 8,
+   "meshRows": 12,
+   "src": "./characters/huanguang/parts/hoodie_sleeve_R.png",
    "bounds": {
     "x": 2006,
     "y": 450,
-    "w": 218,
+    "w": 91,
     "h": 558
    },
    "visible": true,
@@ -503,45 +591,89 @@
    "opacity": 1
   },
   {
-   "id": "armwarmer_L",
-   "name": "armwarmer_L",
-   "nameZh": "左臂套",
+   "id": "armwarmer_upper_L",
+   "name": "armwarmer_upper_L",
+   "nameZh": "套袖上段_L",
    "group": "body",
    "zIndex": 210,
    "pivot": [
-    2200,
-    860
+    2208,
+    778
    ],
    "meshCols": 6,
-   "meshRows": 12,
-   "src": "./characters/huanguang/parts/armwarmer_L.png",
+   "meshRows": 6,
+   "src": "./characters/huanguang/parts/armwarmer_upper_L.png",
    "bounds": {
     "x": 2100,
     "y": 688,
     "w": 216,
-    "h": 362
+    "h": 181
    },
    "visible": true,
    "opacity": 1
   },
   {
-   "id": "armwarmer_R",
-   "name": "armwarmer_R",
-   "nameZh": "右臂套",
+   "id": "armwarmer_lower_L",
+   "name": "armwarmer_lower_L",
+   "nameZh": "套袖下段_L",
    "group": "body",
-   "zIndex": 220,
+   "zIndex": 211,
    "pivot": [
-    1640,
-    860
+    2208,
+    957
    ],
    "meshCols": 6,
-   "meshRows": 12,
-   "src": "./characters/huanguang/parts/armwarmer_R.png",
+   "meshRows": 6,
+   "src": "./characters/huanguang/parts/armwarmer_lower_L.png",
+   "bounds": {
+    "x": 2100,
+    "y": 865,
+    "w": 216,
+    "h": 185
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "armwarmer_upper_R",
+   "name": "armwarmer_upper_R",
+   "nameZh": "套袖上段_R",
+   "group": "body",
+   "zIndex": 211,
+   "pivot": [
+    1641,
+    773
+   ],
+   "meshCols": 6,
+   "meshRows": 6,
+   "src": "./characters/huanguang/parts/armwarmer_upper_R.png",
    "bounds": {
     "x": 1530,
     "y": 684,
     "w": 222,
-    "h": 358
+    "h": 179
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "armwarmer_lower_R",
+   "name": "armwarmer_lower_R",
+   "nameZh": "套袖下段_R",
+   "group": "body",
+   "zIndex": 212,
+   "pivot": [
+    1641,
+    950
+   ],
+   "meshCols": 6,
+   "meshRows": 6,
+   "src": "./characters/huanguang/parts/armwarmer_lower_R.png",
+   "bounds": {
+    "x": 1530,
+    "y": 859,
+    "w": 222,
+    "h": 183
    },
    "visible": true,
    "opacity": 1
@@ -956,9 +1088,9 @@
    "meshRows": 3,
    "src": "./characters/huanguang/parts/mouth_cavity.png",
    "bounds": {
-    "x": 1896,
-    "y": 314,
-    "w": 40,
+    "x": 1902,
+    "y": 304,
+    "w": 36,
     "h": 32
    },
    "visible": true,
@@ -1022,9 +1154,9 @@
    "meshRows": 3,
    "src": "./characters/huanguang/parts/mouth_lip_open.png",
    "bounds": {
-    "x": 1896,
-    "y": 314,
-    "w": 40,
+    "x": 1902,
+    "y": 304,
+    "w": 36,
     "h": 32
    },
    "visible": true,
