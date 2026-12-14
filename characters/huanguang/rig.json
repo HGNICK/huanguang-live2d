@@ -905,17 +905,17 @@
    "group": "face",
    "zIndex": 405,
    "pivot": [
-    1854,
-    230
+    1858,
+    235
    ],
    "meshCols": 6,
    "meshRows": 2,
    "src": "./characters/huanguang/parts/brow_L.png",
    "bounds": {
-    "x": 1810,
-    "y": 212,
-    "w": 90,
-    "h": 36
+    "x": 1832,
+    "y": 228,
+    "w": 52,
+    "h": 14
    },
    "visible": true,
    "opacity": 1
@@ -927,17 +927,17 @@
    "group": "face",
    "zIndex": 406,
    "pivot": [
-    1970,
-    218
+    1959,
+    217
    ],
    "meshCols": 6,
    "meshRows": 2,
    "src": "./characters/huanguang/parts/brow_R.png",
    "bounds": {
-    "x": 1924,
-    "y": 200,
-    "w": 92,
-    "h": 36
+    "x": 1930,
+    "y": 210,
+    "w": 58,
+    "h": 14
    },
    "visible": true,
    "opacity": 1
@@ -1027,7 +1027,7 @@
     "w": 24,
     "h": 24
    },
-   "visible": true,
+   "visible": false,
    "opacity": 1
   },
   {
@@ -1049,7 +1049,7 @@
     "w": 50,
     "h": 28
    },
-   "visible": true,
+   "visible": false,
    "opacity": 1
   },
   {
@@ -1093,7 +1093,7 @@
     "w": 50,
     "h": 28
    },
-   "visible": true,
+   "visible": false,
    "opacity": 1
   },
   {
@@ -1115,7 +1115,7 @@
     "w": 66,
     "h": 32
    },
-   "visible": true,
+   "visible": false,
    "opacity": 1
   },
   {
@@ -1137,7 +1137,7 @@
     "w": 50,
     "h": 28
    },
-   "visible": true,
+   "visible": false,
    "opacity": 1
   },
   {
@@ -1225,7 +1225,7 @@
     "w": 24,
     "h": 24
    },
-   "visible": true,
+   "visible": false,
    "opacity": 1
   },
   {
@@ -1247,7 +1247,7 @@
     "w": 56,
     "h": 26
    },
-   "visible": true,
+   "visible": false,
    "opacity": 1
   },
   {
@@ -1291,7 +1291,7 @@
     "w": 56,
     "h": 26
    },
-   "visible": true,
+   "visible": false,
    "opacity": 1
   },
   {
@@ -1313,7 +1313,7 @@
     "w": 68,
     "h": 32
    },
-   "visible": true,
+   "visible": false,
    "opacity": 1
   },
   {
@@ -1335,7 +1335,7 @@
     "w": 56,
     "h": 26
    },
-   "visible": true,
+   "visible": false,
    "opacity": 1
   },
   {
