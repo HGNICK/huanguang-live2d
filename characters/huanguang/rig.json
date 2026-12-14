@@ -487,17 +487,17 @@
    "group": "body",
    "zIndex": 240,
    "pivot": [
-    2240,
-    1120
+    2291,
+    1054
    ],
    "meshCols": 6,
    "meshRows": 6,
    "src": "./characters/huanguang/parts/hand_L.png",
    "bounds": {
-    "x": 2236,
-    "y": 1010,
-    "w": 110,
-    "h": 158
+    "x": 2222,
+    "y": 932,
+    "w": 138,
+    "h": 244
    },
    "visible": true,
    "opacity": 1
@@ -509,17 +509,17 @@
    "group": "body",
    "zIndex": 250,
    "pivot": [
-    1600,
-    1120
+    1542,
+    1047
    ],
    "meshCols": 6,
    "meshRows": 6,
    "src": "./characters/huanguang/parts/hand_R.png",
    "bounds": {
-    "x": 1488,
-    "y": 1010,
-    "w": 108,
-    "h": 144
+    "x": 1474,
+    "y": 932,
+    "w": 136,
+    "h": 230
    },
    "visible": true,
    "opacity": 1
