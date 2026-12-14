@@ -1,12 +1,51 @@
 {
- "id": "huanguang",
- "name": {
-  "zh-CN": "幻光",
-  "en": "Huanguang"
- },
- "author": "huanguang-ip",
- "license": "CC-BY-NC-SA-4.0",
- "tagline": {
-  "zh-CN": "本地流水线拆件（Nano Banana 3 + 主体对照）"
- }
+  "schema": 1,
+  "id": "huanguang",
+  "rig": "rig.json",
+  "assetBase": ".",
+  "avatar": {
+    "candidates": [
+      "avatar.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.18,
+      "offsetY": 10
+    },
+    "eyeGaze": {
+      "irisX": 12,
+      "irisUpY": 9,
+      "irisDownY": 9,
+      "pupilX": 14,
+      "pupilUpY": 10,
+      "pupilDownY": 10,
+      "highlightMainX": 7,
+      "highlightMainY": 5,
+      "highlightSubX": 5,
+      "highlightSubY": 4
+    }
+  },
+  "i18n": {
+    "zh-CN": {
+      "name": "幻光",
+      "studioTitle": "幻光 Studio",
+      "tagline": "本地 Nano Banana 3 流水线拆件 · 34 层 · 网格变形",
+      "featureHint": "发丝三段摆动、眨眼、转头，完整 34 层"
+    },
+    "zh-TW": {
+      "name": "幻光",
+      "studioTitle": "幻光 Studio",
+      "tagline": "本地 Nano Banana 3 流水線拆件 · 34 層 · 網格變形",
+      "featureHint": "髮絲三段擺動、眨眼、轉頭，完整 34 層"
+    },
+    "en": {
+      "name": "Huanguang",
+      "studioTitle": "Huanguang Studio",
+      "tagline": "Local Nano Banana 3 pipeline · 34 layers · mesh deformation",
+      "featureHint": "Three-segment hair swing, blinking, head turn, 34 layers"
+    }
+  },
+  "license": "CC-BY-NC-SA-4.0"
 }
