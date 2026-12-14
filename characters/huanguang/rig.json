@@ -628,8 +628,8 @@
    "bounds": {
     "x": 1530,
     "y": 859,
-    "w": 222,
-    "h": 183
+    "w": 230,
+    "h": 203
    },
    "visible": true,
    "opacity": 1
@@ -905,17 +905,17 @@
    "group": "face",
    "zIndex": 405,
    "pivot": [
-    1858,
-    235
+    1859,
+    237
    ],
    "meshCols": 6,
    "meshRows": 2,
    "src": "./characters/huanguang/parts/brow_L.png",
    "bounds": {
-    "x": 1832,
+    "x": 1829,
     "y": 228,
-    "w": 52,
-    "h": 14
+    "w": 60,
+    "h": 18
    },
    "visible": true,
    "opacity": 1
@@ -927,8 +927,8 @@
    "group": "face",
    "zIndex": 406,
    "pivot": [
-    1959,
-    217
+    1960,
+    219
    ],
    "meshCols": 6,
    "meshRows": 2,
@@ -936,8 +936,8 @@
    "bounds": {
     "x": 1930,
     "y": 210,
-    "w": 58,
-    "h": 14
+    "w": 60,
+    "h": 18
    },
    "visible": true,
    "opacity": 1
