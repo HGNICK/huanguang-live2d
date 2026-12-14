@@ -665,8 +665,8 @@
    "opacity": 1
   },
   {
-   "id": "mouth",
-   "name": "mouth",
+   "id": "mouth_closed",
+   "name": "mouth_closed",
    "nameZh": "嘴",
    "group": "face",
    "zIndex": 460,
@@ -676,7 +676,7 @@
    ],
    "meshCols": 8,
    "meshRows": 4,
-   "src": "./characters/huanguang/parts/mouth.png",
+   "src": "./characters/huanguang/parts/mouth_closed.png",
    "bounds": {
     "x": 951,
     "y": 152,
@@ -687,8 +687,8 @@
    "opacity": 1
   },
   {
-   "id": "eye_closed_L",
-   "name": "eye_closed_L",
+   "id": "eye_L_closed",
+   "name": "eye_L_closed",
    "nameZh": "左眼闭眼",
    "group": "face",
    "zIndex": 470,
@@ -698,19 +698,19 @@
    ],
    "meshCols": 8,
    "meshRows": 4,
-   "src": "./characters/huanguang/parts/eye_closed_L.png",
+   "src": "./characters/huanguang/parts/eye_L_closed.png",
    "bounds": {
     "x": 918,
     "y": 122,
     "w": 28,
     "h": 25
    },
-   "visible": false,
+   "visible": true,
    "opacity": 1
   },
   {
-   "id": "eye_closed_R",
-   "name": "eye_closed_R",
+   "id": "eye_R_closed",
+   "name": "eye_R_closed",
    "nameZh": "右眼闭眼",
    "group": "face",
    "zIndex": 475,
@@ -720,19 +720,19 @@
    ],
    "meshCols": 8,
    "meshRows": 4,
-   "src": "./characters/huanguang/parts/eye_closed_R.png",
+   "src": "./characters/huanguang/parts/eye_R_closed.png",
    "bounds": {
     "x": 965,
     "y": 115,
     "w": 28,
     "h": 22
    },
-   "visible": false,
+   "visible": true,
    "opacity": 1
   },
   {
-   "id": "headphones_band",
-   "name": "headphones_band",
+   "id": "headdress_main",
+   "name": "headdress_main",
    "nameZh": "耳机",
    "group": "accessory",
    "zIndex": 480,
@@ -742,7 +742,7 @@
    ],
    "meshCols": 8,
    "meshRows": 8,
-   "src": "./characters/huanguang/parts/headphones_band.png",
+   "src": "./characters/huanguang/parts/headdress_main.png",
    "bounds": {
     "x": 883,
     "y": 26,
