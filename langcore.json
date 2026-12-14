@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "name": "幻光",
+  "description": "幻光 —— 本地流水线拆件的 Live2D 风格角色（服装 A）",
+  "author": "HGNICK",
+  "license": "CC-BY-NC-SA-4.0",
+  "characters": [
+    {
+      "pack": "characters/huanguang/pack.json"
+    }
+  ]
+}
