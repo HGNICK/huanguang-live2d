@@ -63,50 +63,6 @@
    "opacity": 1
   },
   {
-   "id": "sock_L",
-   "name": "sock_L",
-   "nameZh": "左袜",
-   "group": "body",
-   "zIndex": 30,
-   "pivot": [
-    2000,
-    1580
-   ],
-   "meshCols": 8,
-   "meshRows": 14,
-   "src": "./characters/huanguang/parts/sock_L.png",
-   "bounds": {
-    "x": 1982,
-    "y": 1304,
-    "w": 218,
-    "h": 532
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "sock_R",
-   "name": "sock_R",
-   "nameZh": "右袜",
-   "group": "body",
-   "zIndex": 40,
-   "pivot": [
-    1780,
-    1580
-   ],
-   "meshCols": 8,
-   "meshRows": 14,
-   "src": "./characters/huanguang/parts/sock_R.png",
-   "bounds": {
-    "x": 1716,
-    "y": 1318,
-    "w": 140,
-    "h": 518
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
    "id": "thigh_L",
    "name": "thigh_L",
    "nameZh": "左大腿",
@@ -465,16 +421,16 @@
    "group": "body",
    "zIndex": 180,
    "pivot": [
-    2115,
+    2159,
     729
    ],
-   "meshCols": 12,
+   "meshCols": 10,
    "meshRows": 12,
    "src": "./characters/huanguang/parts/hoodie_R.png",
    "bounds": {
-    "x": 2006,
+    "x": 2095,
     "y": 450,
-    "w": 218,
+    "w": 129,
     "h": 558
    },
    "visible": true,
@@ -487,16 +443,16 @@
    "group": "body",
    "zIndex": 185,
    "pivot": [
-    1736,
+    1691,
     716
    ],
-   "meshCols": 12,
+   "meshCols": 10,
    "meshRows": 12,
    "src": "./characters/huanguang/parts/hoodie_L.png",
    "bounds": {
     "x": 1628,
     "y": 450,
-    "w": 216,
+    "w": 127,
     "h": 532
    },
    "visible": true,
@@ -701,6 +657,138 @@
    "opacity": 1
   },
   {
+   "id": "sock_top_L",
+   "name": "sock_top_L",
+   "nameZh": "袜口_L",
+   "group": "body",
+   "zIndex": 240,
+   "pivot": [
+    2091,
+    1346
+   ],
+   "meshCols": 8,
+   "meshRows": 3,
+   "src": "./characters/huanguang/parts/sock_top_L.png",
+   "bounds": {
+    "x": 1982,
+    "y": 1304,
+    "w": 218,
+    "h": 85
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "sock_leg_L",
+   "name": "sock_leg_L",
+   "nameZh": "袜筒_L",
+   "group": "body",
+   "zIndex": 241,
+   "pivot": [
+    2091,
+    1564
+   ],
+   "meshCols": 8,
+   "meshRows": 12,
+   "src": "./characters/huanguang/parts/sock_leg_L.png",
+   "bounds": {
+    "x": 1982,
+    "y": 1378,
+    "w": 218,
+    "h": 372
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "sock_top_R",
+   "name": "sock_top_R",
+   "nameZh": "袜口_R",
+   "group": "body",
+   "zIndex": 241,
+   "pivot": [
+    1786,
+    1359
+   ],
+   "meshCols": 8,
+   "meshRows": 3,
+   "src": "./characters/huanguang/parts/sock_top_R.png",
+   "bounds": {
+    "x": 1716,
+    "y": 1318,
+    "w": 140,
+    "h": 82
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "sock_foot_L",
+   "name": "sock_foot_L",
+   "nameZh": "袜脚_L",
+   "group": "body",
+   "zIndex": 242,
+   "pivot": [
+    2091,
+    1788
+   ],
+   "meshCols": 8,
+   "meshRows": 4,
+   "src": "./characters/huanguang/parts/sock_foot_L.png",
+   "bounds": {
+    "x": 1982,
+    "y": 1740,
+    "w": 218,
+    "h": 96
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "sock_leg_R",
+   "name": "sock_leg_R",
+   "nameZh": "袜筒_R",
+   "group": "body",
+   "zIndex": 242,
+   "pivot": [
+    1786,
+    1571
+   ],
+   "meshCols": 8,
+   "meshRows": 12,
+   "src": "./characters/huanguang/parts/sock_leg_R.png",
+   "bounds": {
+    "x": 1716,
+    "y": 1390,
+    "w": 140,
+    "h": 363
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "sock_foot_R",
+   "name": "sock_foot_R",
+   "nameZh": "袜脚_R",
+   "group": "body",
+   "zIndex": 243,
+   "pivot": [
+    1786,
+    1789
+   ],
+   "meshCols": 8,
+   "meshRows": 4,
+   "src": "./characters/huanguang/parts/sock_foot_R.png",
+   "bounds": {
+    "x": 1716,
+    "y": 1742,
+    "w": 140,
+    "h": 94
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
    "id": "hand_R",
    "name": "hand_R",
    "nameZh": "右手",
@@ -811,6 +899,72 @@
    "opacity": 1
   },
   {
+   "id": "mouth_tongue",
+   "name": "mouth_tongue",
+   "nameZh": "舌",
+   "group": "head",
+   "zIndex": 331,
+   "pivot": [
+    1920,
+    320
+   ],
+   "meshCols": 6,
+   "meshRows": 3,
+   "src": "./characters/huanguang/parts/mouth_tongue.png",
+   "bounds": {
+    "x": 1902,
+    "y": 304,
+    "w": 36,
+    "h": 32
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "mouth_teeth",
+   "name": "mouth_teeth",
+   "nameZh": "牙",
+   "group": "head",
+   "zIndex": 332,
+   "pivot": [
+    1920,
+    320
+   ],
+   "meshCols": 6,
+   "meshRows": 2,
+   "src": "./characters/huanguang/parts/mouth_teeth.png",
+   "bounds": {
+    "x": 1902,
+    "y": 304,
+    "w": 36,
+    "h": 32
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "mouth_pout",
+   "name": "mouth_pout",
+   "nameZh": "嘟嘴",
+   "group": "head",
+   "zIndex": 337,
+   "pivot": [
+    1919,
+    320
+   ],
+   "meshCols": 4,
+   "meshRows": 3,
+   "src": "./characters/huanguang/parts/mouth_pout.png",
+   "bounds": {
+    "x": 1907,
+    "y": 304,
+    "w": 25,
+    "h": 32
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
    "id": "brow_L",
    "name": "brow_L",
    "nameZh": "左眉",
@@ -872,6 +1026,28 @@
     "y": 254,
     "w": 50,
     "h": 28
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_R_lash_upper",
+   "name": "eye_R_lash_upper",
+   "nameZh": "上睫毛_R",
+   "group": "face",
+   "zIndex": 442,
+   "pivot": [
+    1960,
+    249
+   ],
+   "meshCols": 8,
+   "meshRows": 2,
+   "src": "./characters/huanguang/parts/eye_R_lash_upper.png",
+   "bounds": {
+    "x": 1932,
+    "y": 236,
+    "w": 56,
+    "h": 26
    },
    "visible": true,
    "opacity": 1
@@ -965,6 +1141,50 @@
    "opacity": 1
   },
   {
+   "id": "eye_R_highlight_main",
+   "name": "eye_R_highlight_main",
+   "nameZh": "主高光_R",
+   "group": "face",
+   "zIndex": 448,
+   "pivot": [
+    1960,
+    249
+   ],
+   "meshCols": 4,
+   "meshRows": 3,
+   "src": "./characters/huanguang/parts/eye_R_highlight_main.png",
+   "bounds": {
+    "x": 1932,
+    "y": 236,
+    "w": 56,
+    "h": 26
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_R_starry",
+   "name": "eye_R_starry",
+   "nameZh": "星星_R",
+   "group": "face",
+   "zIndex": 449,
+   "pivot": [
+    1960,
+    249
+   ],
+   "meshCols": 4,
+   "meshRows": 3,
+   "src": "./characters/huanguang/parts/eye_R_starry.png",
+   "bounds": {
+    "x": 1932,
+    "y": 236,
+    "w": 56,
+    "h": 26
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
    "id": "eye_R_sclera",
    "name": "eye_R_sclera",
    "nameZh": "眼白_R",
@@ -982,6 +1202,28 @@
     "y": 236,
     "w": 56,
     "h": 26
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_L_lash_upper",
+   "name": "eye_L_lash_upper",
+   "nameZh": "上睫毛_L",
+   "group": "face",
+   "zIndex": 452,
+   "pivot": [
+    1859,
+    268
+   ],
+   "meshCols": 8,
+   "meshRows": 2,
+   "src": "./characters/huanguang/parts/eye_L_lash_upper.png",
+   "bounds": {
+    "x": 1834,
+    "y": 254,
+    "w": 50,
+    "h": 28
    },
    "visible": true,
    "opacity": 1
@@ -1097,6 +1339,50 @@
    "opacity": 1
   },
   {
+   "id": "eye_L_highlight_main",
+   "name": "eye_L_highlight_main",
+   "nameZh": "主高光_L",
+   "group": "face",
+   "zIndex": 458,
+   "pivot": [
+    1859,
+    268
+   ],
+   "meshCols": 4,
+   "meshRows": 3,
+   "src": "./characters/huanguang/parts/eye_L_highlight_main.png",
+   "bounds": {
+    "x": 1834,
+    "y": 254,
+    "w": 50,
+    "h": 28
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_L_starry",
+   "name": "eye_L_starry",
+   "nameZh": "星星_L",
+   "group": "face",
+   "zIndex": 459,
+   "pivot": [
+    1859,
+    268
+   ],
+   "meshCols": 4,
+   "meshRows": 3,
+   "src": "./characters/huanguang/parts/eye_L_starry.png",
+   "bounds": {
+    "x": 1834,
+    "y": 254,
+    "w": 50,
+    "h": 28
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
    "id": "mouth_closed",
    "name": "mouth_closed",
    "nameZh": "嘴",
@@ -1141,6 +1427,50 @@
    "opacity": 1
   },
   {
+   "id": "back_hair_upper",
+   "name": "back_hair_upper",
+   "nameZh": "back_hair_upper",
+   "group": "hair",
+   "zIndex": 460,
+   "pivot": [
+    1914,
+    116
+   ],
+   "meshCols": 10,
+   "meshRows": 4,
+   "src": "./characters/huanguang/parts/back_hair_upper.png",
+   "bounds": {
+    "x": 1722,
+    "y": 56,
+    "w": 384,
+    "h": 120
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "back_hair_mid",
+   "name": "back_hair_mid",
+   "nameZh": "back_hair_mid",
+   "group": "hair",
+   "zIndex": 461,
+   "pivot": [
+    1914,
+    227
+   ],
+   "meshCols": 10,
+   "meshRows": 4,
+   "src": "./characters/huanguang/parts/back_hair_mid.png",
+   "bounds": {
+    "x": 1722,
+    "y": 164,
+    "w": 384,
+    "h": 126
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
    "id": "mouth_lip_open",
    "name": "mouth_lip_open",
    "nameZh": "张嘴",
@@ -1163,23 +1493,23 @@
    "opacity": 1
   },
   {
-   "id": "hair_bangs",
-   "name": "hair_bangs",
-   "nameZh": "中刘海",
+   "id": "back_hair_lower",
+   "name": "back_hair_lower",
+   "nameZh": "back_hair_lower",
    "group": "hair",
-   "zIndex": 470,
+   "zIndex": 462,
    "pivot": [
-    1910,
-    300
+    1914,
+    341
    ],
-   "meshCols": 14,
-   "meshRows": 12,
-   "src": "./characters/huanguang/parts/hair_bangs.png",
+   "meshCols": 10,
+   "meshRows": 4,
+   "src": "./characters/huanguang/parts/back_hair_lower.png",
    "bounds": {
-    "x": 1794,
-    "y": 76,
-    "w": 228,
-    "h": 222
+    "x": 1722,
+    "y": 278,
+    "w": 384,
+    "h": 126
    },
    "visible": true,
    "opacity": 1
@@ -1400,6 +1730,72 @@
     "y": 150,
     "w": 170,
     "h": 270
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "bangs_center",
+   "name": "bangs_center",
+   "nameZh": "刘海_中",
+   "group": "hair",
+   "zIndex": 500,
+   "pivot": [
+    1907,
+    187
+   ],
+   "meshCols": 8,
+   "meshRows": 10,
+   "src": "./characters/huanguang/parts/bangs_center.png",
+   "bounds": {
+    "x": 1862,
+    "y": 76,
+    "w": 91,
+    "h": 222
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "bangs_side_L",
+   "name": "bangs_side_L",
+   "nameZh": "刘海_左",
+   "group": "hair",
+   "zIndex": 501,
+   "pivot": [
+    1835,
+    187
+   ],
+   "meshCols": 8,
+   "meshRows": 10,
+   "src": "./characters/huanguang/parts/bangs_side_L.png",
+   "bounds": {
+    "x": 1794,
+    "y": 76,
+    "w": 82,
+    "h": 222
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "bangs_side_R",
+   "name": "bangs_side_R",
+   "nameZh": "刘海_右",
+   "group": "hair",
+   "zIndex": 502,
+   "pivot": [
+    1980,
+    187
+   ],
+   "meshCols": 8,
+   "meshRows": 10,
+   "src": "./characters/huanguang/parts/bangs_side_R.png",
+   "bounds": {
+    "x": 1939,
+    "y": 76,
+    "w": 83,
+    "h": 222
    },
    "visible": true,
    "opacity": 1
