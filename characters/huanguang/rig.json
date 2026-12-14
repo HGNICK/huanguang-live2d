@@ -67,7 +67,7 @@
    "name": "back_hair_upper",
    "nameZh": "back_hair_upper",
    "group": "hair",
-   "zIndex": 2,
+   "zIndex": 1,
    "pivot": [
     1914,
     113
@@ -89,7 +89,7 @@
    "name": "back_hair_mid",
    "nameZh": "back_hair_mid",
    "group": "hair",
-   "zIndex": 3,
+   "zIndex": 2,
    "pivot": [
     1919,
     284
