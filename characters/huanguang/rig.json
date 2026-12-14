@@ -25,32 +25,7 @@
   960,
   160
  ],
- "faceTurn": {
-  "chinHeight": 0.98
- },
  "parts": [
-  {
-   "id": "body_fill",
-   "name": "body_fill",
-   "nameZh": "身体底片",
-   "group": "body",
-   "zIndex": -10,
-   "pivot": [
-    960,
-    540
-   ],
-   "meshCols": 12,
-   "meshRows": 20,
-   "src": "./characters/huanguang/parts/body_fill.png",
-   "bounds": {
-    "x": 0,
-    "y": 0,
-    "w": 1920,
-    "h": 1080
-   },
-   "visible": true,
-   "opacity": 1
-  },
   {
    "id": "body_base",
    "name": "body_base",
@@ -730,7 +705,7 @@
     "w": 28,
     "h": 25
    },
-   "visible": true,
+   "visible": false,
    "opacity": 1
   },
   {
@@ -752,7 +727,7 @@
     "w": 28,
     "h": 22
    },
-   "visible": true,
+   "visible": false,
    "opacity": 1
   },
   {
