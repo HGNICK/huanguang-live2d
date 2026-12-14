@@ -621,8 +621,8 @@
    "opacity": 1
   },
   {
-   "id": "eye_L",
-   "name": "eye_L",
+   "id": "eyeball_L",
+   "name": "eyeball_L",
    "nameZh": "左眼",
    "group": "face",
    "zIndex": 440,
@@ -632,7 +632,7 @@
    ],
    "meshCols": 8,
    "meshRows": 4,
-   "src": "./characters/huanguang/parts/eye_L.png",
+   "src": "./characters/huanguang/parts/eyeball_L.png",
    "bounds": {
     "x": 917,
     "y": 127,
@@ -643,8 +643,8 @@
    "opacity": 1
   },
   {
-   "id": "eye_R",
-   "name": "eye_R",
+   "id": "eyeball_R",
+   "name": "eyeball_R",
    "nameZh": "右眼",
    "group": "face",
    "zIndex": 450,
@@ -654,7 +654,7 @@
    ],
    "meshCols": 8,
    "meshRows": 4,
-   "src": "./characters/huanguang/parts/eye_R.png",
+   "src": "./characters/huanguang/parts/eyeball_R.png",
    "bounds": {
     "x": 966,
     "y": 118,
