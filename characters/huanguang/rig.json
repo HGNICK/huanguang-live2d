@@ -1660,9 +1660,9 @@
    "meshRows": 6,
    "src": "./characters/huanguang/parts/headdress_cup_L.png",
    "bounds": {
-    "x": 1990,
+    "x": 1992,
     "y": 150,
-    "w": 170,
+    "w": 165,
     "h": 270
    },
    "visible": true,
