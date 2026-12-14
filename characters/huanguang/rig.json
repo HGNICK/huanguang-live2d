@@ -2,7 +2,21 @@
  "schema": 2,
  "modelName": "huanguang-nb3-local-rgba",
  "version": "1.0.0",
- "bust": false,
+ "bust": {
+  "left": [
+   925,
+   292
+  ],
+  "right": [
+   993,
+   292
+  ],
+  "radius": [
+   46,
+   42
+  ],
+  "amount": 0.55
+ },
  "canvasWidth": 1920,
  "canvasHeight": 1080,
  "headPivot": [
@@ -27,8 +41,8 @@
  ],
  "parts": [
   {
-   "id": "body_base",
-   "name": "body_base",
+   "id": "base_under",
+   "name": "base_under",
    "nameZh": "底图补层",
    "group": "body",
    "zIndex": 0,
@@ -38,7 +52,7 @@
    ],
    "meshCols": 16,
    "meshRows": 36,
-   "src": "./characters/huanguang/parts/body_base.png",
+   "src": "./characters/huanguang/parts/base_under.png",
    "bounds": {
     "x": 0,
     "y": 0,
@@ -269,8 +283,8 @@
    "opacity": 1
   },
   {
-   "id": "tee",
-   "name": "tee",
+   "id": "bodice_tee",
+   "name": "bodice_tee",
    "nameZh": "白色短上衣",
    "group": "body",
    "zIndex": 160,
@@ -278,9 +292,9 @@
     955,
     300
    ],
-   "meshCols": 10,
-   "meshRows": 10,
-   "src": "./characters/huanguang/parts/tee.png",
+   "meshCols": 16,
+   "meshRows": 14,
+   "src": "./characters/huanguang/parts/bodice_tee.png",
    "bounds": {
     "x": 882,
     "y": 225,
