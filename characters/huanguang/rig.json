@@ -1455,8 +1455,8 @@
    "group": "hair",
    "zIndex": 461,
    "pivot": [
-    1914,
-    227
+    1908,
+    284
    ],
    "meshCols": 10,
    "meshRows": 4,
@@ -1565,8 +1565,8 @@
    "group": "hair",
    "zIndex": 472.2,
    "pivot": [
-    1786,
-    192
+    1810,
+    293
    ],
    "meshCols": 10,
    "meshRows": 14,
@@ -1631,8 +1631,8 @@
    "group": "hair",
    "zIndex": 473.2,
    "pivot": [
-    2052,
-    174
+    2028,
+    284
    ],
    "meshCols": 10,
    "meshRows": 14,
