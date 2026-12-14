@@ -1455,17 +1455,17 @@
    "group": "hair",
    "zIndex": 461,
    "pivot": [
-    1908,
+    1919,
     284
    ],
    "meshCols": 10,
    "meshRows": 4,
    "src": "./characters/huanguang/parts/back_hair_mid.png",
    "bounds": {
-    "x": 1722,
+    "x": 1733,
     "y": 170,
-    "w": 384,
-    "h": 114
+    "w": 373,
+    "h": 228
    },
    "visible": true,
    "opacity": 1
@@ -1488,28 +1488,6 @@
     "y": 304,
     "w": 25,
     "h": 32
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "back_hair_lower",
-   "name": "back_hair_lower",
-   "nameZh": "back_hair_lower",
-   "group": "hair",
-   "zIndex": 462,
-   "pivot": [
-    1914,
-    341
-   ],
-   "meshCols": 10,
-   "meshRows": 4,
-   "src": "./characters/huanguang/parts/back_hair_lower.png",
-   "bounds": {
-    "x": 1722,
-    "y": 284,
-    "w": 384,
-    "h": 114
    },
    "visible": true,
    "opacity": 1
@@ -1565,39 +1543,17 @@
    "group": "hair",
    "zIndex": 472.2,
    "pivot": [
-    1810,
+    1817,
     293
    ],
    "meshCols": 10,
    "meshRows": 14,
    "src": "./characters/huanguang/parts/hair_side_L_b.png",
    "bounds": {
-    "x": 1726,
+    "x": 1733,
     "y": 192,
-    "w": 176,
-    "h": 108
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "hair_side_L_c",
-   "name": "hair_side_L_c",
-   "nameZh": "左侧发·梢",
-   "group": "hair",
-   "zIndex": 472.4,
-   "pivot": [
-    1786,
-    284
-   ],
-   "meshCols": 10,
-   "meshRows": 14,
-   "src": "./characters/huanguang/parts/hair_side_L_c.png",
-   "bounds": {
-    "x": 1726,
-    "y": 284,
-    "w": 176,
-    "h": 110
+    "w": 169,
+    "h": 202
    },
    "visible": true,
    "opacity": 1
@@ -1641,29 +1597,7 @@
     "x": 1954,
     "y": 174,
     "w": 148,
-    "h": 116
-   },
-   "visible": true,
-   "opacity": 1
-  },
-  {
-   "id": "hair_side_R_c",
-   "name": "hair_side_R_c",
-   "nameZh": "右侧发·梢",
-   "group": "hair",
-   "zIndex": 473.4,
-   "pivot": [
-    2052,
-    274
-   ],
-   "meshCols": 10,
-   "meshRows": 14,
-   "src": "./characters/huanguang/parts/hair_side_R_c.png",
-   "bounds": {
-    "x": 1954,
-    "y": 274,
-    "w": 148,
-    "h": 120
+    "h": 220
    },
    "visible": true,
    "opacity": 1
